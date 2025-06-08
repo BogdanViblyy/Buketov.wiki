@@ -1,31 +1,35 @@
+DSDM (Dynamic Systems Development Method)
 What is DSDM?
-DSDM is an Agile framework designed for rapid delivery of projects, especially software, within a fixed budget and timeframe. Unlike traditional methods, it emphasizes business needs and active user involvement throughout the project lifecycle.
+DSDM is an Agile project delivery framework designed to deliver results quickly and effectively. It emphasizes frequent delivery of products, active user involvement, and clear business focus. Originally created to improve RAD (Rapid Application Development), DSDM provides a structured yet flexible approach for managing change and complexity in modern projects.
 
 Core Principles of DSDM
+Focus on the Business Need – Deliver real business benefits early and consistently.
 
-Focus on Business Need – Projects must align with business objectives and deliver measurable value.
+Deliver on Time – Timeboxing and prioritization keep delivery predictable.
 
-Deliver on Time – Timeboxing ensures disciplined progress and timely delivery.
+Collaborate – Stakeholders and developers work closely for success.
 
-Collaborate – Frequent communication among team members and stakeholders is crucial.
+Never Compromise Quality – Quality is built in from the start.
 
-Never Compromise Quality – Quality is built-in and cannot be sacrificed for speed or cost.
+Build Incrementally from Firm Foundations – Work in manageable chunks and adapt.
 
-Build Incrementally – Deliver small, usable components early and often.
+Develop Iteratively – Evolve the solution based on feedback.
 
-Develop Iteratively – Feedback loops help refine understanding and solutions.
+Communicate Continuously and Clearly – Encourage face-to-face and frequent interaction.
 
-Communicate Continuously and Clearly – Clear communication avoids misunderstandings.
-
-Demonstrate Control – Regular progress reporting and tracking of objectives.
+Demonstrate Control – Transparency in progress and decisions is key.
 
 Key Techniques
+MoSCoW Prioritization: Must, Should, Could, Won’t – helps manage scope effectively.
 
-MoSCoW Prioritization – Features are categorized as Must, Should, Could, or Won’t have.
+Timeboxing: Fixed periods (e.g., 2–4 weeks) for tasks or features.
 
-Timeboxing – Work is constrained to fixed periods, preventing scope creep.
+Prototyping: Build partial versions of the product to gain feedback quickly.
 
-Prototyping – Early versions are built to validate ideas quickly.
+Strengths of DSDM
+Works well for time-sensitive and budget-restricted projects.
 
-Ideal For
-Projects needing fast delivery with active customer involvement and where requirements may evolve over time.
+Encourages early risk identification.
+
+Supports high user engagement and regular feedback.
+
